@@ -2,6 +2,8 @@
 #PLAYLIST:ClubeCanais
 # Generated automatically from https://clubecanais.com.br/
 # ===== a) TV ABERTA - REGIOES =====
+#EXTINF:-1 tvg-name="GolMaxx tv" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="a) TV ABERTA - REGIOES",GolMaxx tv
+https://stmv3.srvsh.com.br/danielsantos1104/danielsantos1104/chunklist_w799226122.m3u8
 #EXTINF:-1 tvg-name="RBATV" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="a) TV ABERTA - REGIOES",RBATV
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/chunklist.m3u8
 #EXTINF:-1 tvg-name="RECORD NEWS" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="a) TV ABERTA - REGIOES",RECORD NEWS
@@ -123,8 +125,6 @@ https://video01.brascast.com/rede1220/rede1220/playlist.m3u8
 https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Kidmais" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="DESENHOS",TV Kidmais
 https://stmv1.transmissaodigital.com/tvkidmais/tvkidmais/playlist.m3u8
-#EXTINF:-1 tvg-name="Tv Nilcera" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="DESENHOS",Tv Nilcera
-https://183.giatvcdn.com/ssh101/ssh101/tvnilcera/playlist.m3u8
 # ===== DOCUMENTÁRIOS =====
 #EXTINF:-1 tvg-name="Nature Time Brasil ao vivo" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="DOCUMENTÁRIOS",Nature Time Brasil ao vivo
 https://amg01576-amg01576c12-plex-us-11251.playouts.now.amagi.tv/1080p-cc-por/index.m3u8
@@ -412,8 +412,6 @@ https://cdn.live.br1.jmvstream.com/webtv/ifulrbjz/playlist/chunklist.m3u8
 #EXTINF:-1 tvg-name="Tv Clássicos do Cinema" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="POSIÇÃO PREMIUM",Tv Clássicos do Cinema
 https://srv3.zcast.com.br/classicosdocinema/classicosdocinema/playlist.m3u8
 # ===== PUBLICOS =====
-#EXTINF:-1 tvg-name="Tv antena 10" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="PUBLICOS",Tv antena 10
-https://srt01.logicahost.com.br/a10mais/index.m3u8
 #EXTINF:-1 tvg-name="Tv dunas" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="PUBLICOS",Tv dunas
 https://stmv2.samcast.com.br/wallace4828/wallace4828/playlist.m3u8
 #EXTINF:-1 tvg-name="TV GAMA" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="PUBLICOS",TV GAMA
@@ -572,5 +570,7 @@ https://pop.uniquetv.com.br/hls/uniquetv.m3u8
 https://pop.uniquetv.com.br/hls/viajandopelobrasiltv.m3u8
 #EXTINF:-1 tvg-name="Web TV Acauã Tropical" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="VARIEDADES",Web TV Acauã Tropical
 https://v01.taaqui.org/acauatropical/acauatropical/playlist.m3u8
+#EXTINF:-1 tvg-name="WEB TV CR" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="VARIEDADES",WEB TV CR
+https://stmv1.paineldevideo.com.br/clagpl2/clagpl2/playlist.m3u8
 #EXTINF:-1 tvg-name="XTV" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="VARIEDADES",XTV
 https://stmv8.samcast.com.br/cleusa3086/cleusa3086/playlist.m3u8
