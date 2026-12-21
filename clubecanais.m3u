@@ -115,6 +115,8 @@ https://Stmv1.samcast.com.br/stefany3846/stefany3846/playlist.m3u8
 # ===== DESENHOS =====
 #EXTINF:-1 tvg-name="Geekdot" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="DESENHOS",Geekdot
 https://stream.ichibansys.com:3764/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="Loading" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="DESENHOS",Loading
+https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 #EXTINF:-1 tvg-name="Ministério Infantil TV" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="DESENHOS",Ministério Infantil TV
 https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 #EXTINF:-1 tvg-name="Otaku Sign Tv" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="DESENHOS",Otaku Sign Tv
@@ -125,6 +127,8 @@ https://video01.brascast.com/rede1220/rede1220/playlist.m3u8
 https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Kidmais" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="DESENHOS",TV Kidmais
 https://stmv1.transmissaodigital.com/tvkidmais/tvkidmais/playlist.m3u8
+#EXTINF:-1 tvg-name="Tv Nilcera" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="DESENHOS",Tv Nilcera
+https://183.giatvcdn.com/ssh101/ssh101/tvnilcera/playlist.m3u8
 # ===== DOCUMENTÁRIOS =====
 #EXTINF:-1 tvg-name="Nature Time Brasil ao vivo" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="DOCUMENTÁRIOS",Nature Time Brasil ao vivo
 https://amg01576-amg01576c12-plex-us-11251.playouts.now.amagi.tv/1080p-cc-por/index.m3u8
@@ -244,6 +248,8 @@ https://stmv1.srvif.com/vivavida/vivavida/playlist.m3u8
 #EXTINF:-1 tvg-name="Web TV Calafate Gospel" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="EVANGÉLICA",Web TV Calafate Gospel
 https://stmv2.srvif.com/sidnei/sidnei/playlist.m3u8
 # ===== FILMES =====
+#EXTINF:-1 tvg-name="Brkstv" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="FILMES",Brkstv
+https://stmv8.samcast.com.br/alvaro9088/alvaro9088/playlist.m3u8
 #EXTINF:-1 tvg-name="CANAL SÉRIES CLASSIC" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="FILMES",CANAL SÉRIES CLASSIC
 https://video10.logicahost.com.br/serieclassic/serieclassic/playlist.m3u8
 #EXTINF:-1 tvg-name="CINE CATÁSTROFE" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="FILMES",CINE CATÁSTROFE
@@ -344,6 +350,8 @@ https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 #EXTINF:-1 tvg-name="TV itapetinga kids" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="KIDS",TV itapetinga kids
 https://stmv4.voxtvhd.com.br/eroaldo/eroaldo/playlist.m3u8
 # ===== MUSICA =====
+#EXTINF:-1 tvg-name="Bahiana FM TV" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="MUSICA",Bahiana FM TV
+https://video01.brascast.com/radio8698/radio8698/playlist.m3u8
 #EXTINF:-1 tvg-name="Energia TV" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="MUSICA",Energia TV
 https://srv1.zcast.com.br/pedro1365/pedro1365/playlist.m3u8
 #EXTINF:-1 tvg-name="Lamore Rock Show WebTV" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="MUSICA",Lamore Rock Show WebTV
@@ -435,6 +443,8 @@ https://stmv4.voxtvhd.com.br/nbxpipoca/nbxpipoca/playlist.m3u8
 # ===== SERIADOS =====
 #EXTINF:-1 tvg-name="AWTV STREAMING AO VIVO" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="SERIADOS",AWTV STREAMING AO VIVO
 https://awtv.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="CANAL S+" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="SERIADOS",CANAL S+
+https://srv3.zcast.com.br/canals7144/canals7144/playlist.m3u8
 #EXTINF:-1 tvg-name="Mr. Bean Live Action Ao Vivo" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="SERIADOS",Mr. Bean Live Action Ao Vivo
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/720p-vtt/index.m3u8
 #EXTINF:-1 tvg-name="Nois Paulistas" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="SERIADOS",Nois Paulistas
