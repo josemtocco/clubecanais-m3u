@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T05:34:40Z",
+  "generated_at": "2026-12-24T13:36:06Z",
   "source": "https://clubecanais.com.br/index.php",
   "category_count": 28,
   "category_counts": {
@@ -33,7 +33,7 @@
     "NOTÍCIAS": 11
   },
   "discovered_channels": 241,
-  "active_channels": 277,
+  "active_channels": 279,
   "channels": [
     {
       "id": "578",
@@ -344,8 +344,8 @@
       "stream": "https://stmv5.voxtvhd.com.br/tvrockclassic/tvrockclassic/playlist.m3u8",
       "page": "https://clubecanais.com.br/channel.php?id=634&v=20260930-2",
       "active": true,
-      "status": null,
-      "validation": "retained_uncertain"
+      "status": 206,
+      "validation": "ok"
     },
     {
       "id": "273",
@@ -381,7 +381,7 @@
       "page": "https://clubecanais.com.br/channel.php?id=85&v=20260930-2",
       "active": true,
       "status": 206,
-      "validation": "ok"
+      "validation": "retained_ok"
     },
     {
       "id": "303",
@@ -513,7 +513,7 @@
       "page": "https://clubecanais.com.br/channel.php?id=83&v=20260930-2",
       "active": true,
       "status": 206,
-      "validation": "ok"
+      "validation": "retained_ok"
     },
     {
       "id": "570",
@@ -620,8 +620,8 @@
       "stream": "https://stmv5.voxtvhd.com.br/orlando8704/orlando8704/playlist.m3u8",
       "page": "https://clubecanais.com.br/channel.php?id=312&v=20260930-2",
       "active": true,
-      "status": null,
-      "validation": "retained_uncertain"
+      "status": 206,
+      "validation": "ok"
     },
     {
       "id": "233",
@@ -744,6 +744,18 @@
       "validation": "ok"
     },
     {
+      "id": "150",
+      "name": "Tv Nilcera",
+      "category": "DESENHOS",
+      "location": "",
+      "logo": "https://clubecanais.com.br/img/logo.jpg",
+      "stream": "https://183.giatvcdn.com/ssh101/ssh101/tvnilcera/playlist.m3u8",
+      "page": "https://clubecanais.com.br/channel.php?id=150&v=20260930-2",
+      "active": true,
+      "status": 206,
+      "validation": "ok"
+    },
+    {
       "id": "709",
       "name": "Nature Time Brasil ao vivo",
       "category": "DOCUMENTÁRIOS",
@@ -801,7 +813,7 @@
       "page": "https://clubecanais.com.br/channel.php?id=76&v=20260930-2",
       "active": true,
       "status": 206,
-      "validation": "ok"
+      "validation": "retained_ok"
     },
     {
       "id": "268",
@@ -957,7 +969,7 @@
       "page": "https://clubecanais.com.br/channel.php?id=66&v=20260930-2",
       "active": true,
       "status": 206,
-      "validation": "ok"
+      "validation": "retained_ok"
     },
     {
       "id": "587",
@@ -1004,8 +1016,8 @@
       "stream": "https://stmv5.voxtvhd.com.br/benedito2556/benedito2556/playlist.m3u8",
       "page": "https://clubecanais.com.br/channel.php?id=593&v=20260930-2",
       "active": true,
-      "status": null,
-      "validation": "retained_uncertain"
+      "status": 206,
+      "validation": "ok"
     },
     {
       "id": "65",
@@ -1052,8 +1064,8 @@
       "stream": "https://stmv5.voxtvhd.com.br/josinei8492/josinei8492/playlist.m3u8",
       "page": "https://clubecanais.com.br/channel.php?id=605&v=20260930-2",
       "active": true,
-      "status": null,
-      "validation": "retained_uncertain"
+      "status": 206,
+      "validation": "ok"
     },
     {
       "id": "317",
@@ -1185,7 +1197,7 @@
       "page": "https://clubecanais.com.br/channel.php?id=70&v=20260930-2",
       "active": true,
       "status": 206,
-      "validation": "ok"
+      "validation": "retained_ok"
     },
     {
       "id": "577",
@@ -1209,7 +1221,7 @@
       "page": "https://clubecanais.com.br/channel.php?id=79&v=20260930-2",
       "active": true,
       "status": 206,
-      "validation": "ok"
+      "validation": "retained_ok"
     },
     {
       "id": "450",
@@ -1328,8 +1340,8 @@
       "stream": "https://stmv5.voxtvhd.com.br/paulinho6909/paulinho6909/playlist.m3u8",
       "page": "https://clubecanais.com.br/channel.php?id=624&v=20260930-2",
       "active": true,
-      "status": null,
-      "validation": "retained_uncertain"
+      "status": 206,
+      "validation": "ok"
     },
     {
       "id": "48",
@@ -1508,8 +1520,8 @@
       "stream": "https://stmv5.voxtvhd.com.br/tvibt2026/tvibt2026/playlist.m3u8",
       "page": "https://clubecanais.com.br/channel.php?id=641&v=20260930-2",
       "active": true,
-      "status": null,
-      "validation": "retained_uncertain"
+      "status": 403,
+      "validation": "retained_soft_block"
     },
     {
       "id": "136",
@@ -1593,7 +1605,7 @@
       "page": "https://clubecanais.com.br/channel.php?id=87&v=20260930-2",
       "active": true,
       "status": 206,
-      "validation": "ok"
+      "validation": "retained_ok"
     },
     {
       "id": "196",
@@ -1737,7 +1749,7 @@
       "page": "https://clubecanais.com.br/channel.php?id=75&v=20260930-2",
       "active": true,
       "status": 206,
-      "validation": "ok"
+      "validation": "retained_ok"
     },
     {
       "id": "589",
@@ -1821,7 +1833,7 @@
       "page": "https://clubecanais.com.br/channel.php?id=69&v=20260930-2",
       "active": true,
       "status": 206,
-      "validation": "ok"
+      "validation": "retained_ok"
     },
     {
       "id": "345",
@@ -2016,6 +2028,18 @@
       "validation": "ok"
     },
     {
+      "id": "619",
+      "name": "Bahiana FM TV",
+      "category": "MUSICA",
+      "location": "",
+      "logo": "https://clubecanais.com.br/img/logo.jpg",
+      "stream": "https://video01.brascast.com/radio8698/radio8698/playlist.m3u8",
+      "page": "https://clubecanais.com.br/channel.php?id=619&v=20260930-2",
+      "active": true,
+      "status": 206,
+      "validation": "ok"
+    },
+    {
       "id": "671",
       "name": "Energia TV",
       "category": "MUSICA",
@@ -2037,7 +2061,7 @@
       "page": "https://clubecanais.com.br/channel.php?id=84&v=20260930-2",
       "active": true,
       "status": 206,
-      "validation": "ok"
+      "validation": "retained_ok"
     },
     {
       "id": "365",
@@ -2121,7 +2145,7 @@
       "page": "https://clubecanais.com.br/channel.php?id=77&v=20260930-2",
       "active": true,
       "status": 206,
-      "validation": "ok"
+      "validation": "retained_ok"
     },
     {
       "id": "554",
