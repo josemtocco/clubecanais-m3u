@@ -78,6 +78,8 @@ https://isaocorp.cloudecast.com/recon/index.m3u8
 https://video01.brascast.com/david7639/david7639/playlist.m3u8
 #EXTINF:-1 tvg-name="TV GRANDE NATAL HDTV BRASIL" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="ALTA DEFINIÇÃO ( HD,FHD )",TV GRANDE NATAL HDTV BRASIL
 https://tvgrandenatalhdtv.duckdns.org:3334/hls/live.m3u8
+#EXTINF:-1 tvg-name="TV INFORBAHIA" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="ALTA DEFINIÇÃO ( HD,FHD )",TV INFORBAHIA
+https://stmv4.voxtvhd.com.br/tvinforbahia/tvinforbahia/playlist.m3u8
 #EXTINF:-1 tvg-name="TV LatinaSat" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="ALTA DEFINIÇÃO ( HD,FHD )",TV LatinaSat
 https://www.latinasat.com.br/hls/live/stream/index.m3u8
 #EXTINF:-1 tvg-name="TV Lithoral News" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="ALTA DEFINIÇÃO ( HD,FHD )",TV Lithoral News
@@ -251,8 +253,6 @@ https://srv1.zcast.com.br/oseas3701/oseas3701/playlist.m3u8
 https://stmv7.voxtvhd.com.br/vitoriaplenatv/vitoriaplenatv/playlist.m3u8
 #EXTINF:-1 tvg-name="Viva Vida TV" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="EVANGÉLICA",Viva Vida TV
 https://stmv1.srvif.com/vivavida/vivavida/playlist.m3u8
-#EXTINF:-1 tvg-name="Web TV Calafate Gospel" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="EVANGÉLICA",Web TV Calafate Gospel
-https://stmv2.srvif.com/sidnei/sidnei/playlist.m3u8
 # ===== FILMES =====
 #EXTINF:-1 tvg-name="Brkstv" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="FILMES",Brkstv
 https://stmv8.samcast.com.br/alvaro9088/alvaro9088/playlist.m3u8
@@ -470,8 +470,6 @@ https://stmv8.samcast.com.br/alvaro9088/alvaro9088/playlist.m3u8
 https://stmv8.samcast.com.br/alvaro9088/alvaro9088/playlist.m3u8
 #EXTINF:-1 tvg-name="Cachoeirinha Streaming" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="VARIEDADES",Cachoeirinha Streaming
 https://srv3.zcast.com.br/clictribuna/clictribuna/playlist.m3u8
-#EXTINF:-1 tvg-name="CANAL N" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="VARIEDADES",CANAL N
-https://stmv.webtvninjas.com.br/canaln5188/canaln5188/playlist.m3u8
 #EXTINF:-1 tvg-name="Coletiva.TV" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="VARIEDADES",Coletiva.TV
 https://video02.logicahost.com.br/coletivatv/coletivatv/playlist.m3u8
 #EXTINF:-1 tvg-name="CRN TV" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="VARIEDADES",CRN TV
