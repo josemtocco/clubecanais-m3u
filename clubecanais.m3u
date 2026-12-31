@@ -11,7 +11,7 @@ https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
 #EXTINF:-1 tvg-name="RIT TV" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="a) TV ABERTA - REGIOES",RIT TV
 https://stream.ecast.com.br/rit-tv/index.m3u8
 #EXTINF:-1 tvg-name="SBT AO VIVO" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="a) TV ABERTA - REGIOES",SBT AO VIVO
-https://cache02sp.cdnsimba.com.br/bpk-token/1ac@2korsfxpzfkw2uen0r02p2cfloxslumz2kgqtfaa/bpk-tv/SBTrj/default/SBTrj-audio_160036_und=160000-video=2090000.m3u8
+https://cache02sp.cdnsimba.com.br/bpk-token/1ac@uynjyidhxfbd32s0ewfml1sqrofolcg0uyfiziaa/bpk-tv/SBTrj/default/SBTrj-audio_160036_und=160000-video=2090000.m3u8
 #EXTINF:-1 tvg-name="TV A Crítica ao vivo" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="a) TV ABERTA - REGIOES",TV A Crítica ao vivo
 https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/chunklist.m3u8
 #EXTINF:-1 tvg-name="TV ALAGOINHA" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="a) TV ABERTA - REGIOES",TV ALAGOINHA
@@ -135,8 +135,6 @@ https://video01.brascast.com/rede1220/rede1220/playlist.m3u8
 https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Kidmais" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="DESENHOS",TV Kidmais
 https://stmv1.transmissaodigital.com/tvkidmais/tvkidmais/playlist.m3u8
-#EXTINF:-1 tvg-name="Tv Nilcera" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="DESENHOS",Tv Nilcera
-https://183.giatvcdn.com/ssh101/ssh101/tvnilcera/playlist.m3u8
 # ===== DOCUMENTÁRIOS =====
 #EXTINF:-1 tvg-name="Nature Time Brasil ao vivo" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="DOCUMENTÁRIOS",Nature Time Brasil ao vivo
 https://amg01576-amg01576c12-plex-us-11251.playouts.now.amagi.tv/1080p-cc-por/index.m3u8
@@ -151,8 +149,6 @@ https://stmv2.voxtvhd.com.br/tvnnd/tvnnd/playlist.m3u8
 # ===== EDUCATIVOS =====
 #EXTINF:-1 tvg-name="REDEHTV" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="EDUCATIVOS",REDEHTV
 https://s1.tvr.ovh/video83070/video83070/playlist.m3u8
-#EXTINF:-1 tvg-name="Tv ADC 14.1" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="EDUCATIVOS",Tv ADC 14.1
-https://stmv2.painelvideocast.com.br/6241/6241/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Profissão" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="EDUCATIVOS",TV Profissão
 https://tv03.zas.media:1936/tvprofissao/tvprofissao/playlist.m3u8
 # ===== ESPORTES =====
@@ -253,6 +249,8 @@ https://srv1.zcast.com.br/oseas3701/oseas3701/playlist.m3u8
 https://stmv7.voxtvhd.com.br/vitoriaplenatv/vitoriaplenatv/playlist.m3u8
 #EXTINF:-1 tvg-name="Viva Vida TV" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="EVANGÉLICA",Viva Vida TV
 https://stmv1.srvif.com/vivavida/vivavida/playlist.m3u8
+#EXTINF:-1 tvg-name="Web TV Calafate Gospel" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="EVANGÉLICA",Web TV Calafate Gospel
+https://stmv2.painelvideocast.com.br/6425/6425/playlist.m3u8
 # ===== FILMES =====
 #EXTINF:-1 tvg-name="Brkstv" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="FILMES",Brkstv
 https://stmv8.samcast.com.br/alvaro9088/alvaro9088/playlist.m3u8
@@ -297,7 +295,7 @@ https://stmv1.liveplushd.com.br/tvexplosaofm/tvexplosaofm/playlist.m3u8
 #EXTINF:-1 tvg-name="Tv ktv brasil" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="FILMES",Tv ktv brasil
 https://stmv1.samcast.com.br/paulohenrique5216/paulohenrique5216/playlist.m3u8
 #EXTINF:-1 tvg-name="Tv Miura" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="FILMES",Tv Miura
-https://strv.servidordosdeuses.com/tvmiura/tvmiura/playlist.m3u8
+https://painel.169-58-215-13.nip.io/tv/tv-miura/aovivo.m3u8
 #EXTINF:-1 tvg-name="TV MZ" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="FILMES",TV MZ
 https://stmv4.voxtvhd.com.br/tvmz/tvmz/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Sonata" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="FILMES",TV Sonata
@@ -358,8 +356,6 @@ https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 #EXTINF:-1 tvg-name="TV itapetinga kids" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="KIDS",TV itapetinga kids
 https://stmv4.voxtvhd.com.br/eroaldo/eroaldo/playlist.m3u8
 # ===== MUSICA =====
-#EXTINF:-1 tvg-name="Bahiana FM TV" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="MUSICA",Bahiana FM TV
-https://video01.brascast.com/radio8698/radio8698/playlist.m3u8
 #EXTINF:-1 tvg-name="Energia TV" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="MUSICA",Energia TV
 https://srv1.zcast.com.br/pedro1365/pedro1365/playlist.m3u8
 #EXTINF:-1 tvg-name="Lamore Rock Show WebTV" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="MUSICA",Lamore Rock Show WebTV
@@ -416,6 +412,8 @@ https://video10.logicahost.com.br/tvserrana/tvserrana/playlist.m3u8
 # ===== NOVELA =====
 #EXTINF:-1 tvg-name="Rede Novelas De Televisão" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="NOVELA",Rede Novelas De Televisão
 https://stmv7.voxtvhd.com.br/lucas3274/lucas3274/playlist.m3u8
+#EXTINF:-1 tvg-name="Rede Novelas De Televisão" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="NOVELA",Rede Novelas De Televisão
+https://video11.logicahost.com.br/novelas/novelas/playlist.m3u8
 #EXTINF:-1 tvg-name="Todo Novelas ao vivo" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="NOVELA",Todo Novelas ao vivo
 https://dtsszjrztq9ti.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/c72f0932-db44-4e2b-b586-b6d42ee8063a/3.m3u8
 # ===== POSIÇÃO PREMIUM =====
@@ -446,8 +444,6 @@ https://stmv7.voxtvhd.com.br/marcelo9899/marcelo9899/playlist.m3u8
 https://stmv7.voxtvhd.com.br/nbxtv/nbxtv/playlist.m3u8
 #EXTINF:-1 tvg-name="NBX TV KIDS" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="REDE NBX TV",NBX TV KIDS
 https://stmv4.voxtvhd.com.br/bnxkids/bnxkids/playlist.m3u8
-#EXTINF:-1 tvg-name="NBX TV PIPOCA" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="REDE NBX TV",NBX TV PIPOCA
-https://stmv4.voxtvhd.com.br/nbxpipoca/nbxpipoca/playlist.m3u8
 # ===== SERIADOS =====
 #EXTINF:-1 tvg-name="AWTV STREAMING AO VIVO" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="SERIADOS",AWTV STREAMING AO VIVO
 https://awtv.nuvemplay.live/hls/stream.m3u8
