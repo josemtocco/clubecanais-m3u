@@ -114,6 +114,8 @@ https://video04.logicahost.com.br/schamlztv/schamlztv/playlist.m3u8
 https://stmv5.voxtvhd.com.br/orlando8704/orlando8704/playlist.m3u8
 #EXTINF:-1 tvg-name="TNJ TV NOVA JUAREZ" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="CULTURA",TNJ TV NOVA JUAREZ
 https://stmv2.webtvninjas.com.br/tvnovajuarez/tvnovajuarez/playlist.m3u8
+#EXTINF:-1 tvg-name="TV CNU" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="CULTURA",TV CNU
+https://br5093.streamingdevideo.com.br/wbgpymgwys/wbgpymgwys/playlist.m3u8
 #EXTINF:-1 tvg-name="TVBE Joinville" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="CULTURA",TVBE Joinville
 https://Stmv1.samcast.com.br/stefany3846/stefany3846/playlist.m3u8
 # ===== DESENHOS =====
@@ -445,8 +447,6 @@ https://stmv4.voxtvhd.com.br/bnxkids/bnxkids/playlist.m3u8
 # ===== SERIADOS =====
 #EXTINF:-1 tvg-name="AWTV STREAMING AO VIVO" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="SERIADOS",AWTV STREAMING AO VIVO
 https://awtv.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-name="CANAL S+" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="SERIADOS",CANAL S+
-https://srv3.zcast.com.br/canals7144/canals7144/playlist.m3u8
 #EXTINF:-1 tvg-name="Mr. Bean Live Action Ao Vivo" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="SERIADOS",Mr. Bean Live Action Ao Vivo
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/720p-vtt/index.m3u8
 #EXTINF:-1 tvg-name="Nois Paulistas" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="SERIADOS",Nois Paulistas
@@ -470,8 +470,6 @@ https://video02.logicahost.com.br/coletivatv/coletivatv/playlist.m3u8
 https://stmv7.voxtvhd.com.br/crntv/crntv/playlist.m3u8
 #EXTINF:-1 tvg-name="Espia TV" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="VARIEDADES",Espia TV
 https://video11.logicahost.com.br/espiatv/espiatv/playlist.m3u8
-#EXTINF:-1 tvg-name="FAROVISION" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="VARIEDADES",FAROVISION
-https://streamtv.intervenhosting.net:3754/hybrid/play.m3u8
 #EXTINF:-1 tvg-name="IETV" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="VARIEDADES",IETV
 https://stmv2.painelvideocast.com.br/7976/7976/playlist.m3u8
 #EXTINF:-1 tvg-name="JXS TV" tvg-logo="https://clubecanais.com.br/img/logo.jpg" group-title="VARIEDADES",JXS TV
